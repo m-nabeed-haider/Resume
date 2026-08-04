@@ -1,7 +1,7 @@
 LATEXMK=latexmk
 FLAGS=-pdf -interaction=nonstopmode
 
-all: python ai mlops
+all: python ai mlops cloud
 
 python:
 	$(LATEXMK) $(FLAGS) -output-directory=output python/resume.tex
@@ -12,6 +12,8 @@ ai:
 mlops:
 	$(LATEXMK) $(FLAGS) -output-directory=output mlops/resume.tex
 
+cloud:
+	$(LATEXMK) $(FLAGS) -output-directory=output cloud/resume.tex
 clean:
 	$(LATEXMK) -C
 
