@@ -21,6 +21,7 @@ jobs:
             ai/resume.tex
             mlops/resume.tex
             cloud/resume.tex
+            software/resume.tex
           work_in_root_file_dir: true
 
       - uses: actions/upload-artifact@v4
@@ -31,3 +32,4 @@ jobs:
             ai/resume.pdf
             mlops/resume.pdf
             cloud/resume.pdf
+            software/resume.pdf
